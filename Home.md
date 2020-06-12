@@ -7,9 +7,9 @@ Welcome to the toruchance wiki!
 * MathJaX
 * Mathematics
 * Statistics
-* Software
-  * R
-  * SAS
+  * Software
+    * R
+    * SAS
 
 `
 #include<stdio.h>
