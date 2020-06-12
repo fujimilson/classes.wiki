@@ -8,6 +8,8 @@ Welcome to the toruchance wiki!
 * Mathematics
 * Statistics
 * Software
+  * R
+  * SAS
 
 `
 #include<stdio.h>
