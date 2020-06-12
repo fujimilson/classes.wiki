@@ -7,6 +7,7 @@ Welcome to the toruchance wiki!
 * MathJaX
 * Mathematics
 * Statistics
+* Software
 
 `
 #include<stdio.h>
