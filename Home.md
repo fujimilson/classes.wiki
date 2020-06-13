@@ -4,7 +4,7 @@ Welcome to the toruchance wiki!
 
 ### toruchance のウィキにようこそ！
 * **LaTeX**
-* MathJax
+* _MathJax_
 * Mathematics
 * Statistics
   * Software
