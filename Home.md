@@ -3,7 +3,7 @@ Welcome to the toruchance wiki!
 ***
 
 ### toruchance のウィキにようこそ！
-* LaTeX
+* **LaTeX**
 * MathJax
 * Mathematics
 * Statistics
@@ -11,6 +11,7 @@ Welcome to the toruchance wiki!
     * R
     * SAS
 > 統計科学
+
 `
 #include<stdio.h>
 int main(void){
