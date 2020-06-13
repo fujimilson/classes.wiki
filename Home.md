@@ -10,7 +10,7 @@ Welcome to the toruchance wiki!
   * Software
     * R
     * SAS
-> 
+> 統計科学
 `
 #include<stdio.h>
 int main(void){
