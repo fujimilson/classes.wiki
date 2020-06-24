@@ -1,1 +1,1 @@
-Welcome to the toruchance wiki!
+Welcome to the miscellaneous wiki!
