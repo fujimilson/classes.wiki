@@ -1,1 +1,1 @@
-Welcome to the miscellaneous wiki!
+Welcome to the classes wiki!
